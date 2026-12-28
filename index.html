@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClipAI — Video to Shorts</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="#"><span class="logo">C</span> ClipAI</a><nav><a href="#how">Come funziona</a><a href="#studio">Studio</a></nav><span class="status"><i></i> Beta</span></header>
+<main>
+<section class="hero"><div class="eyebrow">✦ IL TUO STUDIO VIDEO AI</div><h1>Da video lunghi a<br><em>clip memorabili.</em></h1><p>Un unico spazio per preparare Shorts, Reels e TikTok in formato verticale.</p>
+<div class="panel" id="studio"><div class="tabs"><span class="active">Nuovo progetto</span><span>Impostazioni</span></div>
+<label for="videoUrl">LINK DEL VIDEO</label><div class="urlrow"><input id="videoUrl" type="url" placeholder="https://youtube.com/watch?v=..." autocomplete="url"><button id="pasteBtn" class="secondary">Incolla</button></div>
+<div class="or">oppure carica un video dal dispositivo</div><label class="upload" for="videoFile"><span class="uploadicon">＋</span><b>Scegli un file video</b><small>MP4, MOV o WebM</small><input id="videoFile" type="file" accept="video/*"></label>
+<div id="fileName" class="filename"></div>
+<div class="settings"><div><label>DURATA CLIP</label><select id="duration"><option>20–60 secondi</option><option>15–30 secondi</option><option>30–90 secondi</option></select></div><div><label>FORMATO</label><select><option>Verticale 9:16</option><option>Orizzontale 16:9</option><option>Quadrato 1:1</option></select></div><div><label>SOTTOTITOLI</label><select><option>Dinamici</option><option>Semplici</option><option>Disattivati</option></select></div></div>
+<button id="startBtn" class="primary">Prepara il progetto <span>→</span></button><p class="note" id="message">Questa anteprima web non elabora ancora i video: il motore AI va collegato separatamente.</p>
+</div></section>
+<section class="features" id="how"><article><b>01 / ANALISI</b><h3>Trova i momenti migliori</h3><p>Il motore AI analizzerà parlato e scene per individuare i passaggi da trasformare in clip.</p></article><article><b>02 / MONTAGGIO</b><h3>Formato pronto per social</h3><p>Ritaglio verticale, sottotitoli sincronizzati e anteprima delle clip.</p></article><article><b>03 / ESPORTAZIONE</b><h3>Rivedi e scarica</h3><p>Controlla i risultati prima di esportarli e pubblicarli.</p></article></section>
+<footer>ClipAI <span>Prototipo web · Elaborazione AI non ancora collegata</span></footer>
+</main><script src="script.js"></script></body></html>
